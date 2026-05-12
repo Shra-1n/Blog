@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+
+    {% block extra_css %}{% endblock %}
+
+    <title>{% block title %}
+        Clean Blog
+        {% endblock title %}</title>
+</head>
+
+<body>
+
+    <div class="hero mb-5"
+        style="background-image: url('{% block hero_image %}{% static 'images/bg-index.jpg' %}{% endblock hero_image %}');">
+        <nav class="navbar navbar-expand-lg p-2">
+            <div class="container w-25 m-0">
+                <a class="navbar-brand fs-3 fw-bold " href="{% url "index" %}">Clean Blog</a>
+            </div>
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link fw-bold" href="{% url "index" %}">HOME</a></li>
+                <li class="nav-item"><a class="nav-link fw-bold" href="{% url "about" %}">ABOUT</a></li>
+                <li class="nav-item"><a class="nav-link fw-bold" href="{% url "posts" %}">POSTS</a></li>
+                <li class="nav-item"><a class="nav-link fw-bold" href="{% url "contact" %}">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div class="d-flex justify-content-center align-items-center gap-0 hero-content">
+
+            <h1 class="hero-head">
+                {% block hero_head %}Clean Blog{% endblock hero_head %}
+            </h1>
+
+            <h6 class="hero-para">
+                {% block hero_para %}A Blog Theme by Start Bootstrap{% endblock hero_para %}
+            </h6>
+
+        </div>
+    </div>
+
+{% block content %}
+
+{% endblock content %}
+
+
+    <footer>
+        <hr>
+        <div class="footer-content p-5">
+            <div class="footer-logo d-flex justify-content-center">
+                <a href="https://mail.google.com/">
+                    <img class="m-2" src="{% static 'images/email.png' %}" alt="">
+                </a>
+                <a href="https://x.com/">
+                    <img class="m-2" src="{% static 'images/twitter.png' %}" alt="">
+                </a>
+                <a href="https://facebook.com/">
+                    <img class="m-2" src="{% static 'images/facebook.png' %}" alt="">
+                </a>
+                <a href="https://github.com/">
+                    <img class="m-2" src="{% static 'images/github.png' %}" alt="">
+                </a>
+            </div>
+            <div class="footer-para text-center mt-4">
+                <p class="copyright text-black">Copyright © Start Bootstrap 2021</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

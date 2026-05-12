@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block hero_image %}{% static 'images/bg-contact.jpg' %}{% endblock %}
+{% block hero_head %}Contact Me{% endblock  %}
+{% block hero_para %}Have questions? I have answers.{% endblock  %}
+
+{% block content %}
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">send</button>
+</form>
+{% endblock  %}

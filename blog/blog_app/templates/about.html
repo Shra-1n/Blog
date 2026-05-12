@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
+
+{% block hero_image %}{% static 'images/bg-about.jpg' %}{% endblock %}
+{% block hero_head %}About Me{% endblock  %}
+{% block hero_para %}This is what I do.{% endblock  %}
+
+
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col-sm col-md-6 mx-auto">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat exercitationem obcaecati perspiciatis? Laborum facilis nihil inventore? Placeat ullam reprehenderit maiores earum, deleniti illum provident non itaque quasi reiciendis voluptates et unde ex enim laboriosam.</p>
+        </div>
+        <div class="col-sm col-md-6 mx-auto">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque officia est consectetur dolores reiciendis, et repellat earum dignissimos necessitatibus ducimus magni quam porro possimus, quo iure quia consequuntur accusamus. Repellendus cumque distinctio iure dignissimos doloremque praesentium recusandae ipsum unde delectus obcaecati, eius quasi explicabo impedit iusto soluta quae corrupti doloribus.</p>
+        </div>
+        <div class="col-sm col-md-6 mx-auto">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Debitis exercitationem tenetur libero repellat error, adipisci laborum voluptate animi deleniti ratione explicabo eum soluta doloremque veniam, blanditiis maxime quae a praesentium cumque natus assumenda? Quibusdam praesentium rerum natus odit, incidunt ea.</p>
+        </div>
+    </div>
+</div>
+{% endblock  %}

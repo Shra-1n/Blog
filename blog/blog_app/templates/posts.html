@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% load static %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/posts.css' %}">
+{% endblock %}
+
+{% block hero_image %}{% static 'images/bg-post.jpg' %}{% endblock %}
+{% block hero_head %}Posts{% endblock  %}
+{% block hero_para %}{% endblock  %}
+
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col-sm col-md-6 mx-auto">
+            <article class="post-preview">
+                <a href="">
+                    <h2 class="post-title">Man must explore, and this is exploration at its greatest</h2>
+                    <h3 class="post-subtitle">Problems look mighty small from 150 miles up</h3>
+                    <p class="post-meta">Posted by Start Bootstrap on January 31, 2020.</p>
+                </a>
+            </article>
+            <hr>
+        </div>
+        <div class="col-sm col-md-6 mx-auto">
+            <article class="post-preview">
+                <a href="">
+                    <h2 class="post-title">I believe every human has a finite number of heartbeats. I don't intend to waste any of mine.</h2>
+                    <h3 class="post-subtitle">Never in all their history have men been able truly to conceive of the world...</h3>
+                    <p class="post-meta">Posted by Start Bootstrap on January 31, 2020.</p>
+                </a>
+            </article>
+            <hr>
+        </div>
+        <div class="col-sm col-md-6 mx-auto">
+            <article class="post-preview">
+                <a href="">
+                    <h2 class="post-title">Science has not yet mastered prophecy</h2>
+                    <h3 class="post-subtitle">We predict too much for the next year and yet far too little for the next ten.</h3>
+                    <p class="post-meta">Posted by Start Bootstrap on January 31, 2020.</p>
+                </a>
+            </article>
+            <hr>
+            <a class="btn btn-primary float-end " href="">View All Posts →</a>
+        </div>
+    </div>
+</div>
+{% endblock  %}

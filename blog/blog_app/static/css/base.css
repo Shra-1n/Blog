@@ -1,0 +1,78 @@
+.navbar-expand-lg {
+  display: flex;
+  gap: 30px;
+  position: relative;
+  z-index: 1;
+  justify-content: center;
+}
+
+ul {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar-brand {
+  color: white;
+}
+
+.navbar-brand:hover {
+  color: gainsboro;
+}
+
+.nav-link {
+  color: white;
+  font-size: small;
+}
+
+.nav-link:hover {
+  color: gainsboro;
+}
+
+.hero {
+  margin: 0;
+  height: 76vh;
+  position: relative;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.hero::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  height: 65vh;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  flex-direction: column;
+}
+
+.hero-head {
+  font-size: 75px !important;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+}
+
+.hero-para {
+  font-size: 23px;
+  color: white;
+  font-weight: 300;
+}
+
+.logos{
+  margin-top: 10px;
+}
+
+.footer-logo img{
+  height: 45px;
+  width: 45px;
+}

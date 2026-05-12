@@ -1,0 +1,53 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.post-title {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.post-subtitle {
+  font-weight: 300;
+}
+
+.post-meta {
+  font-size: 18px;
+  font-style: italic;
+  color: #6c757d;
+}
+
+.post-preview > a {
+  color: #212529;
+}
+
+a {
+  text-decoration: none;
+  background-color: transparent;
+}
+
+a:hover {
+  color: #0085a1;
+}
+
+.btn {
+  font-size: 14px;
+  font-weight: 800;
+  padding: 15px 25px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 0;
+}
+
+.btn-primary {
+  background-color: #0085a1;
+  border-color: #0085a1;
+}
+
+.btn-primary:hover{
+    color: #fff;
+    background-color: #00657b !important;
+    border-color: #00657b
+}
