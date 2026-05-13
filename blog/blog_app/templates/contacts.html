@@ -1,14 +1,57 @@
 {% extends "base.html" %}
 {% load static %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/contact.css' %}">
+{% endblock %}
 
 {% block hero_image %}{% static 'images/bg-contact.jpg' %}{% endblock %}
-{% block hero_head %}Contact Me{% endblock  %}
-{% block hero_para %}Have questions? I have answers.{% endblock  %}
+{% block hero_head %}Contact Me{% endblock %}
+{% block hero_para %}Have questions? I have answers.{% endblock %}
 
 {% block content %}
-<form method="post">
-    {% csrf_token %}
-    {{ form.as_p }}
-    <button type="submit">send</button>
-</form>
-{% endblock  %}
+<div class="container">
+    <div class="row">
+        <div class="col-sm col-md-6 mx-auto">
+           <div class="contact-section">
+
+    <p class="contact-text">
+        Want to get in touch? Fill out the form below to send me a message and I will
+        get back to you as soon as possible!
+    </p>
+
+    <form method="post" class="contact-form">
+        {% csrf_token %}
+        <!-- {{ form.as_p }} -->
+        <div class="input-group">
+            <input type="text" name="name" required>  <!--The name="" is used to link the model field names,
+             if no name give it will not upload-->
+            <label>Name</label>
+        </div>
+
+        <div class="input-group">
+            <input type="email" name="email" required>
+            <label>Email Address</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" name="phone" required>
+            <label>Phone Number</label>
+        </div>
+
+        <div class="input-group">
+            <textarea rows="5" name="message" required></textarea>
+            <label>Message</label>
+        </div>
+
+        <button type="submit" class="send-btn">
+            SEND
+        </button>
+
+    </form>
+
+</div>
+        </div>
+       
+    </div>
+</div>
+{% endblock %}
